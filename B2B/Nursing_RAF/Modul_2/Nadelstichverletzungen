@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Insta Reel Embed</title>
+  <title>Nadelstichverletzungen – Reel Embed</title>
   <!-- Open Sans laden -->
   <link href="https://fonts.googleapis.com/css?family=Open+Sans&display=swap" rel="stylesheet">
   <style>
@@ -179,22 +179,25 @@
   <div class="phone">
     <div class="screen">
       <video id="reelVideo" preload="metadata" poster="dein-posterbild.jpg">
-        <source src="https://raw.githubusercontent.com/DigEd-Lingoda/DigEd-Uebungen/main/B2B/Doctors/SL/Modul%206/Teil%201/Pr%C3%A4vention%20Rettet%20Leben!-VEED.mp4" type="video/mp4">
+        <!-- https://drive.google.com/file/d/1C_eFmmvOZCqsLoVaOE44XyyGHfQssDRK/view?usp=drive_link -->
+        <source src="HIER-DEINEN-VIDEO-LINK-EINFUEGEN.mp4" type="video/mp4">
         Dein Browser unterstützt dieses Videoformat nicht.
       </video>
       <div class="play-button">►</div>
       <div class="tiktok-ui">
         <div class="sidebar">
-          <div class="profile"><img src="https://raw.githubusercontent.com/DigEd-Lingoda/DigEd-Uebungen/main/B2B/Doctors/SL/Modul%206/Teil%201/profilbild.jpg" alt="@username"></div>
+          <div class="profile">
+            <img src="https://raw.githubusercontent.com/DigEd-Lingoda/DigEd-Uebungen/main/B2B/Doctors/SL/Modul%206/Teil%201/profilbild.jpg" alt="@Lingoda_Health">
+          </div>
           <div class="follow-btn">Folgen</div>
-          <div class="icon like" data-count="123">♥<div class="count">123k</div></div>
-          <div class="icon comment">💬<div class="count">456</div></div>
+          <div class="icon like" data-count="123">♥<div class="count">84k</div></div>
+          <div class="icon comment">💬<div class="count">312</div></div>
           <div class="icon share">↗︎<div class="count">Teilen</div></div>
         </div>
         <div class="bottom-info">
           <div class="username">@Lingoda_Health</div>
-          <div class="description">#Prävention #Check-up #DuBistGefragt</div>
-          <div class="music">Original Sound</div>
+          <div class="description">Richtig handeln bei Nadelstichverletzungen 💉 #Nadelstichverletzung #Arbeitsschutz #Klinikalltag</div>
+          <div class="music">Original Sound – Arbeitssicherheit</div>
         </div>
       </div>
     </div>
