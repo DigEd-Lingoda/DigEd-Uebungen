@@ -179,8 +179,7 @@
   <div class="phone">
     <div class="screen">
       <video id="reelVideo" preload="metadata" poster="dein-posterbild.jpg">
-        <!-- https://drive.google.com/file/d/1C_eFmmvOZCqsLoVaOE44XyyGHfQssDRK/view?usp=drive_link -->
-        <source src="HIER-DEINEN-VIDEO-LINK-EINFUEGEN.mp4" type="video/mp4">
+        <source src="https://raw.githubusercontent.com/DigEd-Lingoda/DigEd-Uebungen/main/B2B/Nursing_RAF/Modul_2/Nadelstichverletzungen_ Sofortmaßnahmen.mp4" type="video/mp4">
         Dein Browser unterstützt dieses Videoformat nicht.
       </video>
       <div class="play-button">►</div>
